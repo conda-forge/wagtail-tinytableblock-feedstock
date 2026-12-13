@@ -20,7 +20,7 @@ build:
 
 requirements:
   host:
-    - python 3.12.*
+    - python ${{ python_min }}.*
     - flit-core >=3.2,<4
     - pip
   run:
